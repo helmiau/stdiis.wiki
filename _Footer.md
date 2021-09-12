@@ -1,0 +1,1 @@
+Tutorial ditulis oleh [Helmi Amirudin](http://helmiau.com/about), jika ada kekeliruan dan kekurangan, tolong kirimkan kritik dan saran di [ruang diskusi ini](https://github.com/helmiau/stdiis/discussions/22)

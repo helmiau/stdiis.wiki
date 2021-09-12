@@ -43,13 +43,30 @@ Bagian ini berisi langkah untuk menambahkan, mengubah, menghapus file dari dafta
 1. Pastikan antum sudah terdaftar sebagai kolaborator pada repository ini. Jika belum, silahkan daftarkan diri antum di [ruang diskusi ini](https://github.com/helmiau/stdiis/discussions/23).
 2. Klik [link ini](https://github.com/helmiau/stdiis/edit/main/README.md) untuk mengubah laman situs.
 3. Cari **### Nama_Prodi Semester_Nomor**, contoh: *### Akhwal Syakhsiyyah Semester 4*.
-4. Salin keterangan dibawah ini, dan letakkan pada kolom **```Write Comment```**:
+4. Salin keterangan dibawah ini, dan letakkan pada kolom **```Edit file```**:
 
 ```
+
 - (IL8210) MatkulA - *[Unduh File](http://link)*
   > Diampu oleh **Ust. Fulan**
   > - Ket.Matkul
+
 ```
+  > Contoh :
+```
+### Akhwal Syakhsiyyah Semester 4
+
+- (IL8212) Balaghoh - *[Unduh File](http://link)*
+  > Diampu oleh **Ust. Fulan**
+  > - Ket.Matkul
+                                                       < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+- (IL8210) MatkulA - *[Unduh File](http://link)*       < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+  > Diampu oleh **Ust. Fulan**                         < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+  > - Ket.Matkul                                       < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+                                                       < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+
+```
+
 5. Ubah data diatas menjadi data yang antum ingin tambahkan pada repository ini sesuai dengan informasi dibawah.
 ```
 IL8210     : Kode mata kuliah (bisa dilihat di sisita antum).

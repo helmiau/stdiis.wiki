@@ -78,4 +78,5 @@ Ket.Matkul : Keterangan mata kuliah (jam, online/offline, dan sebagainya)
 6. Lalu scroll ke halaman paling bawah, lalu klik tombol **```Commit changes```** untuk mengirim perubahan.
 
 
-##### Tutorial ditulis oleh [Helmi Amirudin](http://helmiau.com/about), jika ada kekeliruan dan kekurangan, tolong kirimkan kritik dan saran di [ruang diskusi ini](https://github.com/helmiau/stdiis/discussions/22)
+### Informasi lainnya
+Tutorial diatas ditulis oleh [Helmi Amirudin](http://helmiau.com/about), jika ada kekeliruan dan kekurangan, tolong kirimkan kritik dan saran di [ruang diskusi ini](https://github.com/helmiau/stdiis/discussions/22)

@@ -9,17 +9,20 @@ Antum ingin berkontribusi untuk menambahkan materi kuliah pada situs ini?
 4. Salin keterangan dibawah ini, dan letakkan pada kolom **```Write Comment```**:
 
 ```
-- (IL8210) MatkulA - *[Unduh File](http://link)*
-  > Diampu oleh **Ust. Fulan**
-  > - Ket.Matkul
+
+- (IL8211) Matkul A - **Ust. Fulan**
+  > Ket.Matkul
+  - Nama File - *[Unduh File](http://link)*
+  - Nama File 2 - *[Unduh File](http://link)*
+
 ```
 5. Ubah data diatas menjadi data yang antum ingin tambahkan pada repository ini sesuai dengan informasi dibawah.
 ```
-IL8210     : Kode mata kuliah (bisa dilihat di sisita antum).
-MatkulA    : Nama mata kuliah.
+IL8211     : Kode mata kuliah (bisa dilihat di sisita atau di ).
+Matkul A   : Nama mata kuliah.
 link       : Link materi/file.
 Ust. Fulan : Dosen/Ustadz/Guru pengampu mata kuliah.
-Ket.Matkul : Keterangan mata kuliah (jam, online/offline, dan sebagainya)
+Ket.Matkul : Keterangan mata kuliah (jam, online/offline, dan sebagainya). Hapus baris ini jika tidak diperlukan.
 ```
 6. Lalu klik tombol **```Comment```** berwarna hijau di bagian bawah halaman untuk mengirim kontribusi.
 7. Tunggu update dari kontributor/kolaborator untuk memperbaharui situs (karena langkah pada bagian ini hanya bisa dimasukkan oleh kolaborator).
@@ -43,40 +46,39 @@ Bagian ini berisi langkah untuk menambahkan, mengubah, menghapus file dari dafta
 1. Pastikan antum sudah terdaftar sebagai kolaborator pada repository ini. Jika belum, silahkan daftarkan diri antum di [ruang diskusi ini](https://github.com/helmiau/stdiis/discussions/23).
 2. Klik [link ini](https://github.com/helmiau/stdiis/edit/main/README.md) untuk mengubah laman situs.
 3. Cari **### Nama_Prodi Semester_Nomor**, contoh: *### Akhwal Syakhsiyyah Semester 4*.
-4. Salin keterangan dibawah ini, dan letakkan pada kolom **```Edit file```**:
+4. Salin keterangan dibawah ini, dan letakkan pada kolom **```Edit file```** :
 
 ```
 
-- (IL8210) MatkulA - *[Unduh File](http://link)*
-  > Diampu oleh **Ust. Fulan**
-  > - Ket.Matkul
+- (IL8211) Matkul A - **Ust. Fulan**
+  - Nama File - *[Unduh File](http://www.helmiau.com)*
+  - Nama File 2 - *[Unduh File](http://www.helmiau.com)*
 
 ```
   > Contoh :
 ```
 ### Akhwal Syakhsiyyah Semester 4
 
-- (IL8212) Balaghoh - *[Unduh File](http://link)*
-  > Diampu oleh **Ust. Fulan**
-  > - Ket.Matkul
-                                                       < Baris ini merupakan baris tambahan dari baris yang disalin diatas
-- (IL8210) MatkulA - *[Unduh File](http://link)*       < Baris ini merupakan baris tambahan dari baris yang disalin diatas
-  > Diampu oleh **Ust. Fulan**                         < Baris ini merupakan baris tambahan dari baris yang disalin diatas
-  > - Ket.Matkul                                       < Baris ini merupakan baris tambahan dari baris yang disalin diatas
-                                                       < Baris ini merupakan baris tambahan dari baris yang disalin diatas
-
+- (IL8211) Matkul A - **Ust. Fulan**
+  - Nama File - *[Unduh File](http://www.helmiau.com)*
+  - Nama File 2 - *[Unduh File](http://www.helmiau.com)*
+                                                          < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+- (IL8210) MatkulA - *[Unduh File](http://link)*          < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+  - Nama File - *[Unduh File](http://www.helmiau.com)*    < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+  - Nama File 2 - *[Unduh File](http://www.helmiau.com)*  < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+                                                          < Baris ini merupakan baris tambahan dari baris yang disalin diatas
 ```
 
 5. Ubah data diatas menjadi data yang antum ingin tambahkan pada repository ini sesuai dengan informasi dibawah.
 ```
-IL8210     : Kode mata kuliah (bisa dilihat di sisita antum).
-MatkulA    : Nama mata kuliah.
+IL8211     : Kode mata kuliah (bisa dilihat di sisita atau di ).
+Matkul A   : Nama mata kuliah.
 link       : Link materi/file.
 Ust. Fulan : Dosen/Ustadz/Guru pengampu mata kuliah.
-Ket.Matkul : Keterangan mata kuliah (jam, online/offline, dan sebagainya)
+Ket.Matkul : Keterangan mata kuliah (jam, online/offline, dan sebagainya). Hapus baris ini jika tidak diperlukan.
 ```
 6. Lalu scroll ke halaman paling bawah, lalu klik tombol **```Commit changes```** untuk mengirim perubahan.
 
 
 ### Informasi lainnya
-Tutorial diatas ditulis oleh [Helmi Amirudin](http://helmiau.com/about), jika ada kekeliruan dan kekurangan, tolong kirimkan kritik dan saran di [ruang diskusi ini](https://github.com/helmiau/stdiis/discussions/22)
+Tutorial diatas ditulis oleh [Helmi Amirudin](http://helmiau.com/about), jika ada kekeliruan dan kekurangan ataupun masih bingung, silahkan kirimkan kritik dan saran ataupun pertanyaan di [ruang diskusi ini](https://github.com/helmiau/stdiis/discussions/22) atau [Telegram](https://t.me/helmiau)

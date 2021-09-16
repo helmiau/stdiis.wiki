@@ -74,12 +74,13 @@ Bagian ini berisi langkah untuk menambahkan, mengubah, menghapus file dari dafta
 
 5. Ubah data diatas menjadi data yang antum ingin tambahkan pada repository ini sesuai dengan informasi dibawah.
 ```
-IL8211     : Kode mata kuliah (bisa dilihat di sisita atau di [Unduh Jadwal Perkuliahan PDF](https://github.com/helmiau/stdiis/releases/download/akademik/Jadwal.Perkuliahan.2021.Gasal.v04.pdf) atau [Lihat Jadwal Perkuliahan Secara Online](https://raw.githubusercontent.com/helmiau/stdiis/main/dokumen/Jadwal-Perkuliahan-2021-Gasal%20v04.svg).).
+IL8211     : Kode mata kuliah (bisa dilihat di sisita atau di jadwal perkuliahan).
 Matkul A   : Nama mata kuliah.
 link       : Link materi/file.
 Ust. Fulan : Dosen/Ustadz/Guru pengampu mata kuliah.
 Ket.Matkul : Keterangan mata kuliah (jam, online/offline, dan sebagainya). Hapus baris ini jika tidak diperlukan.
 ```
+> Jadwal Perkuliahan : [Unduh PDF](https://github.com/helmiau/stdiis/releases/download/akademik/Jadwal.Perkuliahan.2021.Gasal.v04.pdf) atau [Lihat Online](https://raw.githubusercontent.com/helmiau/stdiis/main/dokumen/Jadwal-Perkuliahan-2021-Gasal%20v04.svg).
 6. Lalu scroll ke halaman paling bawah, lalu klik tombol **```Commit changes```** untuk mengirim perubahan.
 
 

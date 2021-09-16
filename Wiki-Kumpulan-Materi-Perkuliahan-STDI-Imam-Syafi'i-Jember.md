@@ -82,7 +82,8 @@ Ust. Fulan : Dosen/Ustadz/Guru pengampu mata kuliah.
 Ket.Matkul : Keterangan mata kuliah (jam, online/offline, dan sebagainya). Hapus baris ini jika tidak diperlukan.
 ```
 > Jadwal Perkuliahan : [Unduh PDF](https://github.com/helmiau/stdiis/releases/download/akademik/Jadwal.Perkuliahan.2021.Gasal.v04.pdf) atau [Lihat Online](https://raw.githubusercontent.com/helmiau/stdiis/main/dokumen/Jadwal-Perkuliahan-2021-Gasal%20v04.svg).
-6. Lalu scroll ke halaman paling bawah, lalu klik tombol **```Commit changes```** untuk mengirim perubahan.
+6. Lalu tambahkan nama antum (sebagai kredit/kontributor) pada bagian **```Kontributor```**, scroll hingga bawah.
+7. Lalu scroll ke halaman paling bawah, lalu klik tombol **```Commit changes```** untuk mengirim perubahan.
 
 
 ### Informasi lainnya

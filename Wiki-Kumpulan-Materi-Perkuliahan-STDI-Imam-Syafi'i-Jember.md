@@ -18,12 +18,13 @@ Antum ingin berkontribusi untuk menambahkan materi kuliah pada situs ini?
 ```
 5. Ubah data diatas menjadi data yang antum ingin tambahkan pada repository ini sesuai dengan informasi dibawah.
 ```
-IL8211     : Kode mata kuliah (bisa dilihat di sisita atau di ).
+IL8211     : Kode mata kuliah (bisa dilihat di sisita atau di jadwal perkuliahan).
 Matkul A   : Nama mata kuliah.
 link       : Link materi/file.
 Ust. Fulan : Dosen/Ustadz/Guru pengampu mata kuliah.
 Ket.Matkul : Keterangan mata kuliah (jam, online/offline, dan sebagainya). Hapus baris ini jika tidak diperlukan.
 ```
+> Jadwal Perkuliahan : [Unduh PDF](https://github.com/helmiau/stdiis/releases/download/akademik/Jadwal.Perkuliahan.2021.Gasal.v04.pdf) atau [Lihat Online](https://raw.githubusercontent.com/helmiau/stdiis/main/dokumen/Jadwal-Perkuliahan-2021-Gasal%20v04.svg).
 6. Lalu klik tombol **```Comment```** berwarna hijau di bagian bawah halaman untuk mengirim kontribusi.
 7. Tunggu update dari kontributor/kolaborator untuk memperbaharui situs (karena langkah pada bagian ini hanya bisa dimasukkan oleh kolaborator).
 

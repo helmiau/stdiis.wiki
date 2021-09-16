@@ -51,6 +51,7 @@ Bagian ini berisi langkah untuk menambahkan, mengubah, menghapus file dari dafta
 ```
 
 - (IL8211) Matkul A - **Ust. Fulan**
+  > Ket.Matkul
   - Nama File - *[Unduh File](http://www.helmiau.com)*
   - Nama File 2 - *[Unduh File](http://www.helmiau.com)*
 
@@ -60,18 +61,20 @@ Bagian ini berisi langkah untuk menambahkan, mengubah, menghapus file dari dafta
 ### Akhwal Syakhsiyyah Semester 4
 
 - (IL8211) Matkul A - **Ust. Fulan**
-  - Nama File - *[Unduh File](http://www.helmiau.com)*
-  - Nama File 2 - *[Unduh File](http://www.helmiau.com)*
-                                                          < Baris ini merupakan baris tambahan dari baris yang disalin diatas
-- (IL8210) MatkulA - *[Unduh File](http://link)*          < Baris ini merupakan baris tambahan dari baris yang disalin diatas
-  - Nama File - *[Unduh File](http://www.helmiau.com)*    < Baris ini merupakan baris tambahan dari baris yang disalin diatas
-  - Nama File 2 - *[Unduh File](http://www.helmiau.com)*  < Baris ini merupakan baris tambahan dari baris yang disalin diatas
-                                                          < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+  > Ket.Matkul
+  - Nama File - *[Unduh File](http://link)*
+  - Nama File 2 - *[Unduh File](http://link)*
+                                               < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+- (IL8210) MatkulA - **Ust. Fulan**            < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+  > Ket.Matkul                                 < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+  - Nama File - *[Unduh File](http://link)*    < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+  - Nama File 2 - *[Unduh File](http://link)*  < Baris ini merupakan baris tambahan dari baris yang disalin diatas
+                                               < Baris ini merupakan baris tambahan dari baris yang disalin diatas
 ```
 
 5. Ubah data diatas menjadi data yang antum ingin tambahkan pada repository ini sesuai dengan informasi dibawah.
 ```
-IL8211     : Kode mata kuliah (bisa dilihat di sisita atau di ).
+IL8211     : Kode mata kuliah (bisa dilihat di sisita atau di [Unduh Jadwal Perkuliahan PDF](https://github.com/helmiau/stdiis/releases/download/akademik/Jadwal.Perkuliahan.2021.Gasal.v04.pdf) atau [Lihat Jadwal Perkuliahan Secara Online](https://raw.githubusercontent.com/helmiau/stdiis/main/dokumen/Jadwal-Perkuliahan-2021-Gasal%20v04.svg).).
 Matkul A   : Nama mata kuliah.
 link       : Link materi/file.
 Ust. Fulan : Dosen/Ustadz/Guru pengampu mata kuliah.

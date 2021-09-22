@@ -45,7 +45,33 @@ Cara ini digunakan untuk antum yang tidak memiliki cloud hosting untuk penyimpan
 ### Cara Menambah atau Mengubah Daftar File di Halaman Situs
 Bagian ini berisi langkah untuk menambahkan, mengubah, menghapus file dari daftar yang tertera di situs, dengan langkah sebagai berikut : 
 1. Pastikan antum sudah terdaftar sebagai kolaborator pada repository ini. Jika belum, silahkan daftarkan diri antum di [ruang diskusi ini](https://github.com/helmiau/stdiis/discussions/23).
-2. Klik [link ini](https://github.com/helmiau/stdiis/edit/main/README.md) untuk mengubah laman situs.
+2. Klik [link ini](https://github.com/helmiau/stdiis/tree/main/halaman) untuk mencari file yang ingin di ubah. Berikut informasi tentang file yang ada pada link tersebut
+```
+AKADEMIK.md   : Berisi dokumen, link bagian "Database Akademik" pada helmiau.com/stdiis
+AS1.md        : Berisi dokumen, link bagian "Akhwal Syakhsiyyah Semester 1" pada helmiau.com/stdiis
+AS2.md        : Berisi dokumen, link bagian "Akhwal Syakhsiyyah Semester 2" pada helmiau.com/stdiis
+AS3.md        : Berisi dokumen, link bagian "Akhwal Syakhsiyyah Semester 3" pada helmiau.com/stdiis
+AS4.md        : Berisi dokumen, link bagian "Akhwal Syakhsiyyah Semester 4" pada helmiau.com/stdiis
+AS5.md        : Berisi dokumen, link bagian "Akhwal Syakhsiyyah Semester 5" pada helmiau.com/stdiis
+AS6.md        : Berisi dokumen, link bagian "Akhwal Syakhsiyyah Semester 6" pada helmiau.com/stdiis
+AS7.md        : Berisi dokumen, link bagian "Akhwal Syakhsiyyah Semester 7" pada helmiau.com/stdiis
+AS8.md        : Berisi dokumen, link bagian "Akhwal Syakhsiyyah Semester 8" pada helmiau.com/stdiis
+IH1.md        : Berisi dokumen, link bagian "Ilmu Hadits Semester 1" pada helmiau.com/stdiis
+IH2.md        : Berisi dokumen, link bagian "Ilmu Hadits Semester 2" pada helmiau.com/stdiis
+IH3.md        : Berisi dokumen, link bagian "Ilmu Hadits Semester 3" pada helmiau.com/stdiis
+IH4.md        : Berisi dokumen, link bagian "Ilmu Hadits Semester 4" pada helmiau.com/stdiis
+IH5.md        : Berisi dokumen, link bagian "Ilmu Hadits Semester 5" pada helmiau.com/stdiis
+IH6.md        : Berisi dokumen, link bagian "Ilmu Hadits Semester 6" pada helmiau.com/stdiis
+IH7.md        : Berisi dokumen, link bagian "Ilmu Hadits Semester 7" pada helmiau.com/stdiis
+IH8.md        : Berisi dokumen, link bagian "Ilmu Hadits Semester 8" pada helmiau.com/stdiis
+ILA.md        : Berisi dokumen, link bagian "Idad Lughawi A - Persiapan Bahasa Pemula" pada helmiau.com/stdiis
+ILB.md        : Berisi dokumen, link bagian "Idad Lughawi B - Persiapan Bahasa Lanjutan" pada helmiau.com/stdiis
+LAIN.md       : Berisi dokumen, link bagian "File Lainnya" pada helmiau.com/stdiis
+LOGOSTDIIS.md : Berisi dokumen, link bagian "Kumpulan Logo" pada helmiau.com/stdiis
+TAHFIZ.md     : Berisi dokumen lembar tahfidz pada bagian "Tahfidz" pada helmiau.com/stdiis
+TOAFL.md      : Berisi dokumen, link bagian "TOAFL" pada helmiau.com/stdiis
+```
+
 3. Cari **### Nama_Prodi Semester_Nomor**, contoh: *### Akhwal Syakhsiyyah Semester 4*.
 4. Salin keterangan dibawah ini, dan letakkan pada kolom **```Edit file```** :
 

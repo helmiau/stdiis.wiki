@@ -1,4 +1,4 @@
-# Wiki Kumpulan Materi Perkuliahan STDI Imam Syafi'i Jember
+## Wiki Kumpulan Materi Perkuliahan STDI Imam Syafi'i Jember
 
 Halaman ini berisi tutorial dan cara menambahkan file ke [situs materi STDI Imam Syafi'i Jember](http://helmiau.com/stdiis/)
 
